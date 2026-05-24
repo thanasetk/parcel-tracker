@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/parcel-tracker/sw.js', { scope: '/parcel-tracker/' })})}
